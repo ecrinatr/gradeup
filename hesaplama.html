@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Hesapla | GradeUp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Grade<span>Up.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hesaplama.html">Not Hesapla</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="calculator-section">
+
+            <div class="calculator-heading">
+                <span class="hero-label">GradeUp Hesaplama Aracı</span>
+                <h1>Not Ortalamanı Hesapla</h1>
+                <p>Notlarını gir, ortalamanı kolayca öğren.</p>
+            </div>
+
+            <div class="calculator-card">
+
+                <h2>Not Bilgilerini Gir</h2>
+
+                <form id="gradeForm">
+
+                    <div class="form-group">
+                        <label for="lesson">Ders Adı (İsteğe Bağlı)</label>
+                        <input type="text" id="lesson"
+                            placeholder="Örn: Web Programlama">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="midterm">Vize Notu *</label>
+                        <input type="number" id="midterm"
+                            placeholder="0 - 100" min="0" max="100"
+                            step="any" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="final">Final Notu *</label>
+                        <input type="number" id="final"
+                            placeholder="0 - 100" min="0" max="100"
+                            step="any" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="passingGrade">
+                            Geçme Notu (İsteğe Bağlı)
+                        </label>
+                        <input type="number" id="passingGrade"
+                            placeholder="Örn: 50 veya 70"
+                            min="0" max="100" step="any">
+                    </div>
+
+                    <div class="weight-info">
+                        <div>
+                            <span>Vize Etkisi</span>
+                            <strong>%40</strong>
+                        </div>
+
+                        <div>
+                            <span>Final Etkisi</span>
+                            <strong>%60</strong>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Ortalamamı Hesapla
+                    </button>
+
+                </form>
+
+                <div id="result" class="result-box">
+                    <h3>Sonucun Burada Görünecek</h3>
+                    <p>Notlarını girerek hesaplama yapabilirsin.</p>
+                </div>
+
+            </div>
+
+            <section class="history-section">
+                <div class="history-heading">
+                    <div>
+                        <h2>Hesaplama Geçmişim</h2>
+                        <p>Daha önce yaptığın hesaplamalar.</p>
+                    </div>
+
+                    <button id="clearHistory" class="clear-btn"
+                        type="button">
+                        Geçmişi Temizle
+                    </button>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <p class="empty-history">
+                        Henüz kayıtlı hesaplaman bulunmuyor.
+                    </p>
+                </div>
+            </section>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 GradeUp. Tüm hakları saklıdır.</p>
+        <p>Akademik başarının dijital yardımcısı.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

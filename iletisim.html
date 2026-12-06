@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | GradeUp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Grade<span>Up.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hesaplama.html">Not Hesapla</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contact-hero">
+            <span class="hero-label">Bizimle İletişime Geçin</span>
+            <h1>Size Nasıl Yardımcı Olabiliriz?</h1>
+            <p>
+                Görüş, öneri ve sorularınızı bizimle paylaşabilirsiniz.
+            </p>
+        </section>
+
+        <section class="contact-container">
+
+            <div class="contact-info">
+                <h2>İletişim Bilgileri</h2>
+                <p>
+                    GradeUp hakkındaki düşüncelerinizi ve
+                    önerilerinizi bizimle paylaşın.
+                </p>
+
+                <div class="contact-detail">
+                    <span>📧</span>
+                    <div>
+                        <strong>E-posta</strong>
+                        <p>ecrinatar25@istanbularel.edu.tr</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>🎓</span>
+                    <div>
+                        <strong>Proje</strong>
+                        <p>GradeUp Not Hesaplama Platformu</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>💻</span>
+                    <div>
+                        <strong>Teknoloji</strong>
+                        <p>HTML, CSS ve JavaScript</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <h2>Mesaj Gönder</h2>
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Ad Soyad</label>
+                        <input type="text" id="name"
+                            placeholder="Adınızı girin" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-posta</label>
+                        <input type="email" id="email"
+                            placeholder="ornek@mail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Konu</label>
+                        <input type="text" id="subject"
+                            placeholder="Mesajınızın konusu" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mesajınız</label>
+                        <textarea id="message"
+                            placeholder="Mesajınızı buraya yazın..."
+                            rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Mesajı Gönder
+                    </button>
+
+                </form>
+
+                <div id="contactResult"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 GradeUp. Tüm hakları saklıdır.</p>
+        <p>Akademik başarının dijital yardımcısı.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
